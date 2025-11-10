@@ -1,0 +1,31 @@
+# Dossiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.bak
+
+# Configurations locales
+.env
+config.local.php
+
+# Fichiers de l’environnement XAMPP
+xampp/
+htdocs/
+mysql/
+apache/
+php/
+
+# Bases de données locales
+*.sql~
+*.frm
+*.ibd
+*.myd
+*.myi
+*.sqlite
+
+# Dépendances éventuelles (Composer, Node)
+vendor/
+node_modules/
